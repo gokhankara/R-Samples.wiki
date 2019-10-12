@@ -1,0 +1,1 @@
+Bu repository'de R dilini öğrenmek amacı ile çalışılan kodları görüntüleyebilirsiniz. Proje içindeki kodları online çalıştırmak için https://rstudio.cloud/ adresinden online olarak import edip çalıştırabilirsiniz.
